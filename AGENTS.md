@@ -37,6 +37,7 @@
 | Vue 页面与组件 | [Vue 规范](./agents/Vue规范.md)、[HTML 规范](./agents/HTML规范.md)、[Vue 文件代码排版](./agents/Vue文件代码排版.md)、[TypeScript 规范](./agents/TypeScript规范.md)、[注释规范](./agents/注释规范.md)、[CSS 规范](./agents/CSS规范.md) |
 | Less、CSS、动画 | [CSS 规范](./agents/CSS规范.md) |
 | 常量、列表、配置与默认数据 | [数据排版](./agents/数据排版.md) |
+| PixiJS 页面、组件、场景与业务模块 | [PixiJS 开发规范](./agents/PixiJs开发规范.md) |
 
 - 一次改动涉及多种文件或职责时，相关分类规范都必须读取。
 - 分类文件是详细规则的唯一事实来源；不要在本文件重复维护具体格式规则。
